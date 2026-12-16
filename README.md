@@ -24,18 +24,18 @@
 기존 HTML은 수정하지 않고 따로 보관했고 기존 CSS와 프로젝트 정보를 유지한 상태에서 페이지 생성 방식을 변경했다.
 
 - [1차 과제 Repository](https://github.com/NamChaeEun/NamChaeEun.github.io)
-- [개선 이전 HTML](before/index.html)
-- [HTML 템플릿](template/index.html)
-- [개선 이후 HTML](docs/index.html)
+- [개선 이전 HTML](portfolio-oop/before/index.html)
+- [HTML 템플릿](portfolio-oop/template/index.html)
+- [개선 이후 HTML](portfolio-oop/docs/index.html)
 
 ## 3. 객체 설계 및 협력
 
 | 클래스 | 상태 및 역할 |
 |---|---|
-| [Project](src/Project.java) | 제목, 설명, 사용 기술, 저장소 주소 관리 및 유효성 검사 |
-| [Portfolio](src/Portfolio.java) | Project 객체의 목록 관리, 중복 등록 방지 |
-| [HtmlGenerator](src/HtmlGenerator.java) | HTML 템플릿 관리 및 프로젝트 카드 생성 |
-| [Main](src/Main.java) | 객체 생성, 프로젝트 등록, HTML 생성 요청 및 파일 저장 |
+| [Project](portfolio-oop/src/Project.java) | 제목, 설명, 사용 기술, 저장소 주소 관리 및 유효성 검사 |
+| [Portfolio](portfolio-oop/src/Portfolio.java) | Project 객체의 목록 관리, 중복 등록 방지 |
+| [HtmlGenerator](portfolio-oop/src/HtmlGenerator.java) | HTML 템플릿 관리 및 프로젝트 카드 생성 |
+| [Main](portfolio-oop/src/Main.java) | 객체 생성, 프로젝트 등록, HTML 생성 요청 및 파일 저장 |
 
 Main에서 각각의 프로젝트를 Project 객체로 생성하고 Portfolio의 addProject() 메서드를 호출하여 등록한다.
 
@@ -97,21 +97,22 @@ PortfolioTest.java를 실행하여 정상적인 요청과 잘못된 요청을 �
 
 실행 결과, 빈 제목을 가진 프로젝트와 중복 프로젝트의 등록이 거부되었으며 외부에서 목록을 삭제하는 시도 역시 거부되었다. 이후 최종 프로젝트 수를 조회했을 때 기존 두 프로젝트가 그대로 유지되는 것을 확인했다.
 
-- [테스트 코드](src/PortfolioTest.java)
+
+- [테스트 코드](portfolio-oop/src/PortfolioTest.java)
 
 ### 프로젝트 관리 테스트 결과
 
-![프로젝트 관리 테스트](src/PortfolioTest.java)
+![프로젝트 관리 테스트](portfolio-oop/evidence/portfolio_test.webp)
 
 ### HTML 자동 생성 결과
 
-![HTML 생성 결과](evidence/html_generation)
+![HTML 생성 결과](portfolio-oop/evidence/html_generation.webp)
 
 ### 개선 전후 비교
 
 | 개선 전 | 개선 후 |
 |---|---|
-| ![개선 전](evidence/index_before2) | ![개선 후](evidence/index_oop) |
+| ![개선 전](portfolio-oop/evidence/index_before.webp) | ![개선 후](portfolio-oop/evidence/index_after.webp) |
 | 기존 프로젝트 2개 | 프로젝트 3개 |
 | HTML 직접 작성 | Java 객체를 활용한 HTML 자동 생성 |
 
