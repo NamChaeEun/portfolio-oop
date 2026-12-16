@@ -102,17 +102,17 @@ PortfolioTest.java를 실행하여 정상적인 요청과 잘못된 요청을 �
 
 ### 프로젝트 관리 테스트 결과
 
-![프로젝트 관리 테스트](portfolio-oop/evidence/portfolio_test.webp)
+![프로젝트 관리 테스트](portfolio-oop/evidence/portfolio_test.png)
 
 ### HTML 자동 생성 결과
 
-![HTML 생성 결과](portfolio-oop/evidence/html_generation.webp)
+![HTML 생성 결과](portfolio-oop/evidence/html_generation.png)
 
 ### 개선 전후 비교
 
 | 개선 전 | 개선 후 |
 |---|---|
-| ![개선 전](portfolio-oop/evidence/index_before.webp) | ![개선 후](portfolio-oop/evidence/index_after.webp) |
+| ![개선 전](portfolio-oop/evidence/index_before2.png) | ![개선 후](portfolio-oop/evidence/index_oop.png) |
 | 기존 프로젝트 2개 | 프로젝트 3개 |
 | HTML 직접 작성 | Java 객체를 활용한 HTML 자동 생성 |
 
