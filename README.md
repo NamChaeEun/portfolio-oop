@@ -101,7 +101,7 @@ PortfolioTest.java를 실행하여 정상적인 요청과 잘못된 요청을 �
 
 ### 프로젝트 관리 테스트 결과
 
-![프로젝트 관리 테스트](evidence/portfolio_test)
+![프로젝트 관리 테스트](src/PortfolioTest.java)
 
 ### HTML 자동 생성 결과
 
